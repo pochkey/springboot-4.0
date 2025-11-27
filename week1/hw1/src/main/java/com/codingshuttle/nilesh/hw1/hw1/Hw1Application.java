@@ -7,8 +7,12 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class Hw1Application implements CommandLineRunner {
-	@Autowired
-	CakeBaker cakeBaker;
+
+	private final CakeBaker cakeBaker;
+
+	public Hw1Application(CakeBaker cakeBaker){
+		this.cakeBaker = cakeBaker;
+	}
 
 
 
